@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mural de Recados</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Mural de Recados</h1>
+        <nav>
+            <a href="cadastro.html" class="btn-link">Cadastro</a>
+            <button id="ordenar-btn">Ordenar por Autor</button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Formulário para enviar recado -->
+        <section id="form-section">
+            <h2>Deixe seu recado</h2>
+            <form id="recado-form">
+                <input type="text" id="autor" placeholder="Seu nome" required>
+                <textarea id="mensagem" placeholder="Escreva sua mensagem" required></textarea>
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+
+        <!-- Lista de recados -->
+        <ul id="mural-lista"></ul>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
